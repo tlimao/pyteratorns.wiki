@@ -1,0 +1,10 @@
+```
+pyteratorns/
+    examples/
+    pyteratorns/
+    tests/
+    .gitignore
+    buildozer.spec
+    install_dependencies.py
+    README.md
+```
